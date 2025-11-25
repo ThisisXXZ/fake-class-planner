@@ -11,8 +11,8 @@ if __name__ == '__main__':
     print("      Starting...")
     print("=" * 50)
     print("address:")
-    print("  courses: http://localhost:5000/courses")
-    print("  schedule: http://localhost:5000/schedule")
+    print("  courses: http://localhost:8080/courses")
+    print("  schedule: http://localhost:8080/schedule")
     print("=" * 50)
     
-    app.run(host='0.0.0.0', port=5000, debug=True)
+    app.run(host='0.0.0.0', port=8080, debug=True)
