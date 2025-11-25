@@ -48,9 +48,9 @@ class CourseDataProcessor:
             with open(self.cache_file, 'rb') as f:
                 cache_data = pickle.load(f)
                 self.processed_courses = cache_data['processed_courses']
-                print(f"从缓存加载数据: {self.cache_file}")
+                print(f"loading data: {self.cache_file}")
         except Exception as e:
-            print(f"缓存加载失败: {e}, 重新处理数据")
+            print(f"cache loading failed: {e}, reprocessing data")
             self._load_and_process_data()
     
     def _save_to_cache(self):
